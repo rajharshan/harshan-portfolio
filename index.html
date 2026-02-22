@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harshan Raj | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ===== SCROLL PROGRESS ===== */
+#progress-bar{
+position:fixed;
+top:0;
+left:0;
+height:3px;
+width:0%;
+background:white;
+z-index:9999;
+}
+
+/* ===== REVEAL ===== */
+.reveal{
+opacity:0;
+transform:translateY(50px);
+transition:.9s ease;
+}
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* ===== SPACING ===== */
+.hero{ height:75vh; }
+section{
+padding:80px 10%;
+scroll-margin-top:90px;
+}
+
+.section-divider{
+height:60px;
+background:linear-gradient(to bottom,transparent,
+rgba(255,255,255,0.05),transparent);
+}
+
+/* HERO TEXT */
+.title{ font-size:60px; }
+.subtitle{
+margin-top:15px;
+color:#bdbdbd;
+font-size:20px;
+}
+
+/* typing cursor */
+.cursor{ animation:blink 1s infinite; }
+@keyframes blink{
+0%,50%,100%{opacity:1;}
+25%,75%{opacity:0;}
+}
+
+/* FEATURED PROJECT */
+.featured-project{
+background:linear-gradient(145deg,#111,#0a0a0a);
+border:1px solid #ffffff22;
+padding:50px;
+border-radius:18px;
+margin-bottom:40px;
+cursor:pointer;
+transition:.4s;
+}
+.featured-project:hover{
+transform:translateY(-8px);
+box-shadow:0 25px 60px rgba(0,0,0,.8);
+}
+
+/* CONTACT */
+.contact-container{
+display:flex;
+gap:40px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.contact-item{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:18px;
+color:white;
+text-decoration:none;
+padding:12px 18px;
+border:1px solid #ffffff22;
+border-radius:10px;
+transition:.3s;
+}
+
+.contact-item i{font-size:22px;}
+
+.contact-item:hover{
+background:white;
+color:black;
+transform:translateY(-3px);
+}
+
+h2{ font-size:30px; margin-bottom:18px; }
+
+</style>
+</head>
+
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- NAVBAR -->
+<nav>
+<h2 class="logo">Harshan Raj</h2>
+<ul>
+<li><a href="#projects">Work</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero reveal">
+<div class="hero-text">
+
+<h1 class="title">
+<span id="typing-name"></span><span class="cursor">|</span>
+</h1>
+
+<p class="subtitle" id="subtitle">
+Software Developer crafting modern Android and web experiences.
+</p>
+
+<a href="#projects" class="hero-btn">Explore My Work →</a>
+
+</div>
+</header>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+<h2>About Me</h2>
+
+<p>
+I am <strong>Harshan Raj</strong>, a passionate Computer Science student and
+aspiring Software Developer focused on building practical,
+real-world digital solutions. My work combines problem-solving,
+clean design, and modern technologies to create meaningful
+user experiences.
+</p>
+
+<br>
+
+<p>
+My expertise includes <strong>Android development, full-stack web systems,
+database applications, and blockchain concepts</strong>. I enjoy turning
+ideas into real products — from safety-focused mobile applications
+like <strong>SafeHer</strong> to scalable management systems and decentralized
+platforms designed for transparency.
+</p>
+
+<br>
+
+<p>
+I actively build independent projects to strengthen my knowledge of
+software architecture, backend integration, UI/UX thinking,
+and performance optimization. I strongly believe in learning
+by building complete products rather than focusing only on theory.
+</p>
+
+<br>
+
+<p>
+Currently improving skills in:
+</p>
+
+<ul style="margin-left:20px;line-height:1.9;color:#cfcfcf;">
+<li>Android Development (Kotlin + Firebase)</li>
+<li>Full-Stack Development & DBMS</li>
+<li>Blockchain & Decentralized Applications</li>
+<li>Product-oriented Software Development</li>
+</ul>
+
+<br>
+
+<p>
+My goal is to grow into a developer capable of building impactful,
+user-centered software solutions at an industry level.
+</p>
+
+</section>
+
+<div class="section-divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects" class="reveal">
+<h2>Featured Work</h2>
+
+<div class="featured-project"
+onclick="smoothNavigate('safeher.html')">
+<h3>SafeHer — Women Safety Application</h3>
+<p>
+Emergency safety system using shake detection and real-time alerts.
+</p>
+</div>
+
+<h2>Other Projects</h2>
+
+<div class="projects-container">
+
+<div class="card" onclick="smoothNavigate('qrscanner.html')">
+<h3>QR Code Scanner</h3>
+<p>Scan and generate QR codes using Android APIs.</p>
+</div>
+
+<div class="card" onclick="smoothNavigate('product.html')">
+<h3>Product Management System</h3>
+<p>Database-driven inventory tracking application.</p>
+</div>
+
+<div class="card" onclick="smoothNavigate('blockchain.html')">
+<h3>Blockchain Charity Platform</h3>
+<p>Transparent decentralized donation platform.</p>
+</div>
+
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+
+<div class="contact-container">
+
+<a class="contact-item" href="mailto:harshanraj.493@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+<span>Email Me</span>
+</a>
+
+<a class="contact-item"
+href="https://github.com/rajharshan"
+target="_blank">
+<i class="fa-brands fa-github"></i>
+<span>GitHub Profile</span>
+</a>
+
+</div>
+</section>
+
+<footer class="reveal">
+<p>© 2026 Harshan Raj</p>
+</footer>
+
+<script>
+
+/* PROGRESS BAR */
+window.addEventListener("scroll",()=>{
+const scrollTop=document.documentElement.scrollTop;
+const height=document.documentElement.scrollHeight -
+document.documentElement.clientHeight;
+document.getElementById("progress-bar").style.width =
+(scrollTop/height)*100+"%";
+});
+
+/* REVEAL */
+const reveals=document.querySelectorAll(".reveal");
+window.addEventListener("scroll",()=>{
+reveals.forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-100){
+el.classList.add("active");
+}
+});
+});
+
+/* PAGE TRANSITION */
+function smoothNavigate(link){
+document.body.classList.add("fade-out");
+setTimeout(()=>window.location.href=link,400);
+}
+
+/* NAME TYPING */
+const nameText="Harshan Raj";
+let index=0;
+const subtitle=document.getElementById("subtitle");
+subtitle.style.opacity="0";
+
+function typeName(){
+if(index<nameText.length){
+document.getElementById("typing-name").textContent+=nameText.charAt(index);
+index++;
+setTimeout(typeName,85);
+}else{
+setTimeout(()=>{
+subtitle.style.transition="opacity 1s";
+subtitle.style.opacity="1";
+},300);
+}
+}
+window.addEventListener("load",typeName);
+
+/* CURSOR SPOTLIGHT */
+document.addEventListener("mousemove", e=>{
+document.body.style.setProperty('--x', e.clientX+'px');
+document.body.style.setProperty('--y', e.clientY+'px');
+});
+
+</script>
+
+</body>
+</html>
